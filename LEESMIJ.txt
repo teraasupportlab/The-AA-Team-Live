@@ -1,0 +1,52 @@
+THE AA-TEAM — LIVE IN CONCERT | versie 1.0
+
+INSTALLEREN OP GITHUB PAGES
+1. Pak de ZIP uit.
+2. Upload alle bestanden en de volledige map assets naar de gewenste repository.
+3. Activeer GitHub Pages voor de branch/map waarin index.html staat.
+4. Open je GitHub Pages-link en klik op Start concert.
+Er is geen servercode, CDN, account, API-sleutel of internetdienst nodig.
+Je kunt index.html ook lokaal openen in een recente desktopbrowser; voor
+de beste werking en voor mobiel wordt GitHub Pages (HTTPS) aanbevolen.
+De MP3 start pas na een gebruikersklik vanwege browserbeperkingen.
+
+BEDIENING
+- Start concert / afspelen / pauzeren / opnieuw beginnen
+- Versleep de tijdbalk om naar een ander deel van de muziek te gaan.
+- Camera: Automatisch, Hele band, Zangers, links/rechts of Drumcam.
+- Klik een muzikant of kies deze in het cameramenu voor een close-up.
+- Klik op i voor de complete bandbezetting.
+- Licht: rustig beperkt beweging, kleurintensiteit en automatische wisselingen.
+- Geluid: dempen en volume. Spatie = spelen/pauzeren, F = volledig scherm.
+- Volledig scherm kan door de browser of een iframe geblokkeerd zijn; open
+  in dat geval direct de GitHub Pages-link of gebruik browser-fullscreen.
+
+MUZIEK
+Origineel geüpload bestand: De AA-Team.mp3, 210 seconden, stereo, 48 kHz.
+Voor de animatie is de volledige opname vooraf via FFT geanalyseerd.
+De tijdlijn bevat geluidsenergie in drie frequentiebanden (25-180 Hz,
+180-1800 Hz, 1800-10000 Hz) per 0,1 seconde en 623 gedetecteerde
+transiënten. De sterkste tempo-kandidaat is circa 96 BPM; circa 129 BPM
+is een tweede kandidaat. Dit is een schatting, geen officiële BPM.
+De afspeeltijd van de echte MP3 stuurt de vooraf berekende animatie;
+verspringen en pauzeren behouden de koppeling. Geluidsvolume verandert
+de visuele show niet. Een andere MP3 vereist een nieuwe analyse.
+
+BEZETTING
+AAdje – leadzang; sAArah – zang; sAArtje – keyboard;
+AAdrie – elektrische gitaar; hAArald – drums; kAArel – basgitaar;
+PAAblo – conga's; AArno – dirigent; AAli – saxofoon; chAAng – synthesizer.
+
+V1: de concertposes zijn nieuw gegenereerd naar de bestaande
+mascotte-referenties en poster. Het Ter AA-logo is overgenomen uit
+VirtuAAl-v1. De originele poster is opgenomen als bonusbestand.
+Deze versie animeert volledige 2D-personages en lichtbundels, niet
+afzonderlijke gewrichten, vingers of mond/lipsync. Camerakeuzes in de
+automatische stand zijn vooraf geprogrammeerd, geen gedetecteerde solo's.
+Het podiumbeeld is 1672 × 941 px; dynamische effecten worden op de
+schermresolutie getekend. Er is geen VR-modus in deze eerste versie.
+
+Technische controle: JavaScript-syntax, 10 sprites, audio, tijdlijn en
+bediening zijn statisch en via een gesimuleerde DOM gecontroleerd.
+Een echte browser-render en afspeeltest waren in de bouwomgeving
+niet beschikbaar; test de GitHub Pages-versie in Chrome/Edge.
